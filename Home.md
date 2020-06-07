@@ -23,6 +23,10 @@ Welcome to the robot-api-nodejs wiki!
 
 ### var PAY_ISSUER_LOYALTYCARD = "loyal_IssuerBank_LoyaltyCard";
 
+
+## Lista de API services :
+
+
 /*  "/api/robots"
  *    GET: finds all robots
  *    POST: creates a new robot
