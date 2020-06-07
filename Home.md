@@ -2,26 +2,25 @@ Welcome to the robot-api-nodejs wiki!
 
 ## Los componentes y DB 
 
-### var express = require("express");//hola
-### var ROBOTS_COLLECTION = "robots";
-### var MARTEROBOTS_COLLECTION = "marterobots";
-### var LUNAROBOTS_COLLECTION = "lunarobots";
-### var COMANDOSROBOTS_COLLECTION = "comandosrobots";
-### var ROBOTHISTORY_COLLECTION = "robothistory";
-### var ROBOTS_USUARIO = "usuarios";
-### var ROBOTS_TICKET_SALE_PRODSERV = "robots_ticket_prodserv";
-
-
+* var express = require("express");//hola
+* var ROBOTS_COLLECTION = "robots";
+* var MARTEROBOTS_COLLECTION = "marterobots";
+* var LUNAROBOTS_COLLECTION = "lunarobots";
+* var COMANDOSROBOTS_COLLECTION = "comandosrobots";
+* var ROBOTHISTORY_COLLECTION = "robothistory";
+* var ROBOTS_USUARIO = "usuarios";
+* var ROBOTS_TICKET_SALE_PRODSERV = "robots_ticket_prodserv";
 //to use the api get/post for POS sale store
-### var POS_PAIS = "storesales_coountry";
-### var POS_TIENDA = "storesales_coontrystore";
-### var POS_USUARIO = "storesales_users";
+* var POS_PAIS = "storesales_coountry";
+* var POS_TIENDA = "storesales_coontrystore";
+* var POS_USUARIO = "storesales_users";
 
-### var POS_PRODSERV = "storesales_coontryprodserv";
+* var POS_PRODSERV = "storesales_coontryprodserv";
 
 //to use the api get/post for POS loyalty points /sale store
 
-### var PAY_ISSUER_LOYALTYCARD = "loyal_IssuerBank_LoyaltyCard";
+* var PAY_ISSUER_LOYALTYCARD = "loyal_IssuerBank_LoyaltyCard";
+
 
 
 ## Lista de API services :
